@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBORG | Explore The Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">CYBORG.</h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#technology">Technology</a>
+            <a href="#register">Register</a>
+        </div>
+        <button id="themeBtn" class="theme-btn">☀️</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="robot">🤖</div>
+    <p class="tag">WELCOME TO THE FUTURE</p>
+    <h1>EXPLORE THE <span>FUTURE</span></h1>
+    <p>Discover Artificial Intelligence, Robotics and Next-Generation Technology.</p>
+    <button onclick="explore()">Explore Future</button>
+</section>
+
+<section id="about">
+    <h2>About CYBORG</h2>
+    <p class="description">
+        CYBORG is a futuristic technology concept that explores
+        innovation, creativity and intelligent machines.
+        Discover how technology is shaping tomorrow.
+    </p>
+</section>
+
+<section id="technology">
+    <h2>Explore Future Technology</h2>
+    <p class="description">Click on any card to explore more.</p>
+
+    <div class="cards">
+        <div class="card" onclick="showDetails('ai')">
+            <h3>🤖 Artificial Intelligence</h3>
+            <p>Smart machines and intelligent systems.</p>
+            <span>Explore More →</span>
+        </div>
+
+        <div class="card" onclick="showDetails('robotics')">
+            <h3>🚀 Robotics</h3>
+            <p>Building intelligent robotic systems.</p>
+            <span>Explore More →</span>
+        </div>
+
+        <div class="card" onclick="showDetails('iot')">
+            <h3>🌐 Internet of Things</h3>
+            <p>Connecting devices through technology.</p>
+            <span>Explore More →</span>
+        </div>
+
+        <div class="card" onclick="showDetails('ml')">
+            <h3>🧠 Machine Learning</h3>
+            <p>Machines learning from data.</p>
+            <span>Explore More →</span>
+        </div>
+    </div>
+
+    <div id="technologyDetails" class="details">
+        <h2 id="detailTitle"></h2>
+        <p id="detailText"></p>
+        <button onclick="closeDetails()">Close</button>
+    </div>
+</section>
+
+<section id="countdown">
+    <h2>THE FUTURE STARTS NOW</h2>
+    <p>Innovation begins with one idea.</p>
+
+    <div class="count-box">
+        <div><strong>AI</strong><span>Intelligence</span></div>
+        <div><strong>01</strong><span>Innovation</span></div>
+        <div><strong>∞</strong><span>Possibilities</span></div>
+    </div>
+</section>
+
+<section id="register">
+    <h2>JOIN THE FUTURE</h2>
+    <p class="description">Register your interest in future technology.</p>
+
+    <form id="registerForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="college" placeholder="College Name" required>
+        <button type="submit">Submit Registration</button>
+    </form>
+
+    <p id="formMessage" aria-live="polite"></p>
+</section>
+
+<footer>
+    <h2>CYBORG.</h2>
+    <p>Designed with creativity and technology.</p>
+    <p>© 2026 CYBORG FUTURE. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
